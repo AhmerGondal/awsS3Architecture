@@ -1,0 +1,12 @@
+.env
+.env.local
+node_modules
+dist
+vendor
+.DS_Store
+.vscode
+.idea
+*.log
+*.local
+*.zip
+coverage

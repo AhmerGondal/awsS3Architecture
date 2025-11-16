@@ -1,0 +1,7 @@
+{
+  "name": "demo/s3-explorer-ocr",
+  "type": "project",
+  "require": {
+    "aws/aws-sdk-php": "^3.300"
+  }
+}
